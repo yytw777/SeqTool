@@ -5,8 +5,9 @@ A free WebApp for high-throughput antibody engineering: Convenient batch Sanger 
 
 As someone working with biological data, I noticed that daily sequence processing—like cleaning raw Sanger reads, finding duplicates, or manually charting mutation sites—can be a tedious chore, especially if you want a quick answer without writing a pipeline from scratch.
 
-To make this workflow smoother, I developed SeqTool, a zero-code, web-based ShinyApp designed for molecular biologists and antibody engineers.
-<img width="1208" height="722" alt="捕获" src="https://github.com/user-attachments/assets/da67c3f7-0927-45de-8881-a5817b5bd812" />
+To make this workflow smoother, I developed SeqTool, a zero-code, web-based App designed for molecular biologists and antibody engineers.
+<img width="1505" height="929" alt="捕获-20260626" src="https://github.com/user-attachments/assets/f0d191a2-3700-4ef6-89ce-574d1e2690bb" />
+
 
 Here are the 4 core features currently available:
 
